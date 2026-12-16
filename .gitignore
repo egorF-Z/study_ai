@@ -1,0 +1,19 @@
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.moved-to-trash
+
+# API keys — never commit this file
+Config.plist
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+Package.resolved
